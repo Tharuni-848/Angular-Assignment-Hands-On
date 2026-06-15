@@ -1,0 +1,29 @@
+<div class="container">
+  <h1>Employee Details</h1>
+
+  <div class="details-container" *ngIf="employee">
+    <div class="detail-row">
+      <strong>ID:</strong>
+      <span id="id">{{ employee.id }}</span>
+    </div>
+    <div class="detail-row">
+      <strong>Name:</strong>
+      <span id="name">{{ employee.name }}</span>
+    </div>
+    <div class="detail-row">
+      <strong>Location:</strong>
+      <span id="location">{{ employee.location }}</span>
+    </div>
+    <div class="detail-row">
+      <strong>Email:</strong>
+      <span id="email">{{ employee.email }}</span>
+    </div>
+    <div class="detail-row">
+      <strong>Mobile:</strong>
+      <span id="mobile">{{ employee.mobile }}</span>
+    </div>
+    <div style="margin-top: 20px;">
+      <button id="back" (click)="goBack()">Back</button>
+    </div>
+  </div>
+</div>
